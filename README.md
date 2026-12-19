@@ -1,1 +1,0 @@
-# yolov8-visdrone-small-object-detection
