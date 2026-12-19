@@ -1,0 +1,8 @@
+Metric,"Baseline (YOLOv8n, mapped)",Fine-tuned (YOLOv8n)
+Precision,0.1173,0.3829
+Recall,0.0506,0.2791
+mAP@0.5,0.0353,0.2531
+mAP@0.5:0.95,0.0191,0.1412
+"Inference time (ms, model only)",8.5958,7.5955
+"Total time/image (ms, pre+inf+post)",11.4231,10.7488
+FPS,87.5419,93.0335
