@@ -1,3 +1,0 @@
-model,P@0.25,R@0.25,FP/image,mean conf TP,mean conf FP,P crowded,R crowded,P sparse,R sparse,recall <16px,recall 16-32px,recall 32-96px,recall >96px
-baseline,0.6511,0.0611,1.554,0.486,0.3881,0.6631,0.0538,0.6411,0.0694,0.0008,0.0244,0.1471,0.3249
-fine-tuned,0.6512,0.3524,8.952,0.5881,0.4058,0.6515,0.2755,0.651,0.4383,0.0715,0.3787,0.634,0.7957
